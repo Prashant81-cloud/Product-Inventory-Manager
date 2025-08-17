@@ -31,6 +31,6 @@ Clone the project and run it on your machine:
 
 ```bash
 git clone 
-cd product-inventory-manager
+cd product-inventory-manager https://github.com/Prashant81-cloud/Product-Inventory-Manager
 npm install
 npm start
