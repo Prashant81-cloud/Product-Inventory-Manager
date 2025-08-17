@@ -1,12 +1,36 @@
-# React + Vite
+# 🛒 Product Inventory Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dynamic **React-Redux application** for managing product inventories.  
+Features category-based sorting, as well as the ability to **add, edit, and delete products**.  
+Built with a focus on **seamless user experience** and **efficient state management**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+- ⚛️ React.js  
+- 🔄 Redux (State Management)  
+- 🎨 CSS / Tailwind CSS (if used)  
+- 🌐 Vercel / Netlify (for deployment)  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📦 Features
+- 📑 Category-based product filtering  
+- ➕ Add new products  
+- ✏️ Edit existing products  
+- ❌ Delete products  
+- ⚡ Smooth UI & state updates with Redux  
+- View Detail of Product
+
+---
+
+## 🏃‍♂️ Run Locally
+
+Clone the project and run it on your machine:
+
+```bash
+git clone 
+cd product-inventory-manager
+npm install
+npm start
